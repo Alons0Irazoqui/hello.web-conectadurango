@@ -1,0 +1,647 @@
+/* =============================================
+   CONECTA DURANGO — CONTRATISTA AUTORIZADO MEGA
+   style.css — Custom styles & animations
+   ============================================= */
+
+/* ---------- BASE ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+/* ---------- PRELOADER ---------- */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f2b60 0%, #0b3ea8 45%, #1f6bff 100%);
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+.preloader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-inner {
+  text-align: center;
+  position: relative;
+}
+
+.preloader-ring {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 1.5rem;
+}
+
+.preloader-ring-seg {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid transparent;
+}
+
+.preloader-ring-seg:nth-child(1) {
+  border-top-color: #ffffff;
+  animation: preloaderSpin 1.1s linear infinite;
+}
+
+.preloader-ring-seg:nth-child(2) {
+  inset: 11px;
+  border-right-color: rgba(255, 255, 255, 0.55);
+  animation: preloaderSpin 1.6s linear infinite reverse;
+}
+
+.preloader-ring-seg:nth-child(3) {
+  inset: 22px;
+  border-bottom-color: #ff5fa1;
+  animation: preloaderSpin 0.9s linear infinite;
+}
+
+.preloader-logo {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes preloaderSpin {
+  to { transform: rotate(360deg); }
+}
+
+.preloader-text {
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 0.01em;
+  margin-bottom: 1rem;
+}
+
+.preloader-text-accent {
+  color: #ff5fa1;
+}
+
+.preloader-bar {
+  width: 160px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.preloader-bar-fill {
+  height: 100%;
+  width: 40%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff5fa1, #ffffff);
+  animation: preloaderBar 1.15s ease-in-out infinite;
+}
+
+@keyframes preloaderBar {
+  0%   { transform: translateX(-120%); }
+  100% { transform: translateX(350%); }
+}
+
+/* ---------- SCROLL PROGRESS BAR ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 60;
+  pointer-events: none;
+}
+
+.scroll-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #1f6bff, #ff5fa1);
+}
+
+/* ---------- NAVBAR ---------- */
+#navbar {
+  background: transparent;
+  padding: 0;
+}
+
+#navbar.scrolled {
+  background: rgba(15, 43, 96, 0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- HERO GRADIENT ---------- */
+.hero-gradient {
+  background: linear-gradient(135deg,
+    #0a2050 0%,
+    #0b3ea8 35%,
+    #1f6bff 70%,
+    #5493ff 100%
+  );
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.hero-orb-1 {
+  width: 620px;
+  height: 620px;
+  background: radial-gradient(circle, #5493ff, transparent);
+  top: -220px;
+  right: -120px;
+  opacity: 0.30;
+  animation: orbDrift1 19s ease-in-out infinite;
+}
+
+.hero-orb-2 {
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, #ff5fa1, transparent);
+  bottom: -110px;
+  left: -110px;
+  opacity: 0.22;
+  animation: orbDrift2 23s ease-in-out infinite;
+}
+
+.hero-orb-3 {
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, #a78bfa, transparent);
+  top: 32%;
+  left: 8%;
+  opacity: 0.16;
+  animation: orbDrift3 27s ease-in-out infinite;
+}
+
+@keyframes orbDrift1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(-40px, 35px) scale(1.08); }
+}
+
+@keyframes orbDrift2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(35px, -25px) scale(1.06); }
+}
+
+@keyframes orbDrift3 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(25px, 20px) scale(1.14); }
+}
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+
+/* ---------- HERO PARTICLES CANVAS ---------- */
+.particles-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ---------- GRADIENT SHIMMER TEXT ---------- */
+.text-gradient-shimmer {
+  background: linear-gradient(90deg, #ff5fa1 0%, #ffd6ea 25%, #ff5fa1 50%, #ffd6ea 75%, #ff5fa1 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+/* ---------- SECTION DIVIDERS (animated moving waves) ---------- */
+.section-divider {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  line-height: 0;
+  z-index: 5;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.section-divider--top {
+  top: -1px;
+  bottom: auto;
+}
+
+.wave-track {
+  display: flex;
+  width: 200%;
+  animation: waveScroll 16s linear infinite;
+}
+
+.wave-track--reverse {
+  animation-name: waveScrollReverse;
+  animation-duration: 20s;
+}
+
+.wave-track svg {
+  display: block;
+  width: 50%;
+  height: 70px;
+  flex-shrink: 0;
+}
+
+@keyframes waveScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes waveScrollReverse {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+@media (max-width: 640px) {
+  .wave-track svg {
+    height: 36px;
+  }
+}
+
+/* ---------- HERO PRODUCT IMAGE ---------- */
+.hero-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 0;
+  transition: transform 0.2s ease-out;
+  will-change: transform;
+}
+
+.hero-product-img {
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.12),
+    0 32px 80px rgba(0, 0, 0, 0.45),
+    0 0 60px rgba(84, 147, 255, 0.35);
+  display: block;
+  animation: floatY 5s ease-in-out infinite;
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+.hero-img-badge {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(10, 32, 80, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.18);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+  border-radius: 2rem;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  pointer-events: none;
+}
+
+.hero-img-badge--top {
+  top: 4px;
+}
+
+.hero-img-badge--bottom {
+  bottom: 4px;
+}
+
+@media (max-width: 1023px) {
+  .hero-image-wrapper {
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-image-wrapper {
+    max-width: 300px;
+    padding: 16px 0;
+  }
+
+  .hero-img-badge {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.7rem;
+  }
+}
+
+/* ---------- MAGNETIC BUTTONS ---------- */
+.magnetic-btn {
+  will-change: transform;
+}
+
+/* ---------- FEATURED PLAN CARD GLOW ---------- */
+.plan-card--featured {
+  animation: featuredGlow 3s ease-in-out infinite;
+}
+
+@keyframes featuredGlow {
+  0%, 100% { box-shadow: 0 25px 60px -15px rgba(233, 30, 121, 0.35), 0 0 0 1px rgba(255,255,255,0.06); }
+  50%      { box-shadow: 0 30px 80px -10px rgba(233, 30, 121, 0.55), 0 0 40px 4px rgba(255, 95, 161, 0.25); }
+}
+
+/* ---------- SCROLL INDICATOR ---------- */
+.scroll-indicator-arrow {
+  width: 20px;
+  height: 20px;
+  border-right: 2px solid rgba(255,255,255,0.5);
+  border-bottom: 2px solid rgba(255,255,255,0.5);
+  transform: rotate(45deg);
+  animation: scrollBounce 1.6s ease-in-out infinite;
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.5; }
+  50% { transform: rotate(45deg) translateY(5px); opacity: 1; }
+}
+
+/* ---------- PLAN / ADDON CARDS initial state for animation ---------- */
+.plan-card {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.plan-card.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.addon-card {
+  opacity: 0;
+  transform: translateY(40px) scale(0.97);
+}
+
+.addon-card.animated {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ---------- BENEFIT CARDS initial state ---------- */
+.benefit-card {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.benefit-card.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- SECTION HEADERS initial state ---------- */
+.section-header {
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+.section-header.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- EMPRESAS SECTION ---------- */
+.empresas-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+}
+
+.empresas-content {
+  opacity: 0;
+  transform: translateX(-40px);
+}
+
+.empresas-content.animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.empresas-visual {
+  opacity: 0;
+  transform: translateX(40px);
+}
+
+.empresas-visual.animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---------- CONTACT ---------- */
+.contact-info {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.contact-info.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact-form-wrapper {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.contact-form-wrapper.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- WHATSAPP FLOATING BUTTON ---------- */
+#whatsapp-float {
+  animation: waPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes waPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5),
+                0 20px 40px rgba(34, 197, 94, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 0 14px rgba(34, 197, 94, 0),
+                0 20px 40px rgba(34, 197, 94, 0.4);
+  }
+}
+
+#whatsapp-float:hover {
+  animation: none;
+  box-shadow: 0 20px 50px rgba(34, 197, 94, 0.45);
+}
+
+.whatsapp-tooltip {
+  position: absolute;
+  left: calc(100% + 12px);
+  background: #1f2937;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-5px);
+  transition: all 0.2s ease;
+}
+
+.whatsapp-tooltip::before {
+  content: '';
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-right-color: #1f2937;
+}
+
+#whatsapp-float:hover .whatsapp-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---------- FORM FOCUS STATES ---------- */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+}
+
+/* ---------- HERO ELEMENTS initial state ---------- */
+#hero-badge,
+#hero-title,
+#hero-subtitle,
+#hero-ctas,
+#hero-stats,
+#hero-visual {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* ---------- RESPONSIVE ADJUSTMENTS ---------- */
+@media (max-width: 640px) {
+  #whatsapp-float {
+    width: 56px;
+    height: 56px;
+  }
+
+  #whatsapp-float svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .plan-card:nth-child(2) {
+    transform: scale(1) translateY(40px);
+  }
+
+  .plans-grid {
+    gap: 1rem;
+  }
+}
+
+/* ---------- SCROLL ANIMATIONS TRANSITION ---------- */
+.plan-card,
+.addon-card,
+.benefit-card,
+.section-header,
+.empresas-content,
+.empresas-visual,
+.contact-info,
+.contact-form-wrapper {
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+/* ---------- UTILITY ---------- */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- ACCESSIBILITY: REDUCED MOTION ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-orb,
+  .hero-product-img,
+  .preloader-ring-seg,
+  .preloader-bar-fill,
+  #whatsapp-float,
+  .plan-card--featured,
+  .wave-track {
+    animation: none !important;
+  }
+
+  .wave-track {
+    width: 100%;
+  }
+
+  .wave-track svg {
+    width: 100%;
+  }
+
+  .text-gradient-shimmer {
+    animation: none !important;
+    background: none;
+    -webkit-text-fill-color: initial;
+    color: #ff5fa1;
+  }
+
+  .particles-canvas {
+    display: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

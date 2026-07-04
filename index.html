@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conecta Durango — Internet de Fibra Óptica, TV y Telefonía en Durango</title>
+  <meta name="description" content="Contrata internet de fibra óptica en Durango. Planes desde 200 Megas hasta 1000 Megas, Internet + TV con Xview+, streaming y telefonía incluida. Contratista autorizado, asesoría 100% personalizada. Cotiza por WhatsApp." />
+  <meta name="keywords" content="internet Durango, fibra óptica Durango, planes de internet Durango Dgo, internet hogar Durango, paquetes de internet y TV Durango, Xview Durango, streaming Durango, Mega Móvil Durango, contratista Megacable Durango, internet empresarial Durango" />
+  <meta name="author" content="Conecta Durango" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Conecta Durango — Internet de Alta Velocidad en Durango" />
+  <meta property="og:description" content="Planes de internet simétrico desde 200 hasta 1000 Megas, con TV Xview+, streaming y telefonía. Contratista autorizado con cobertura exclusiva en Durango, Dgo." />
+  <meta property="og:locale" content="es_MX" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50:  '#eef6ff',
+              100: '#dceafe',
+              200: '#b9d5ff',
+              300: '#8cb8ff',
+              400: '#5493ff',
+              500: '#1f6bff',
+              600: '#0d4fd6',
+              700: '#0b3ea8',
+              800: '#0e337f',
+              900: '#0f2b60',
+            },
+            accent: {
+              400: '#ff5fa1',
+              500: '#e91e79',
+              600: '#c11463',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Anime.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-sans bg-white text-gray-900 overflow-x-hidden no-scroll">
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring">
+        <span class="preloader-ring-seg"></span>
+        <span class="preloader-ring-seg"></span>
+        <span class="preloader-ring-seg"></span>
+        <div class="preloader-logo">
+          <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+          </svg>
+        </div>
+      </div>
+      <div class="preloader-text">Conecta<span class="preloader-text-accent">Durango</span></div>
+      <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ============ SCROLL PROGRESS BAR ============ -->
+  <div class="scroll-progress"><div id="scroll-progress-fill" class="scroll-progress-fill"></div></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Logo / Marca -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-primary-600 flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-bold text-white text-lg leading-tight block">Conecta Durango</span>
+            <span class="text-xs text-blue-100 leading-tight block">Contratista Autorizado MEGA</span>
+          </div>
+        </div>
+
+        <!-- Nav Links (desktop) -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#planes" class="text-white/90 hover:text-white font-medium text-sm transition-colors">Planes</a>
+          <a href="#beneficios" class="text-white/90 hover:text-white font-medium text-sm transition-colors">Beneficios</a>
+          <a href="#empresas" class="text-white/90 hover:text-white font-medium text-sm transition-colors">Empresas</a>
+          <a href="#contacto" class="text-white/90 hover:text-white font-medium text-sm transition-colors">Contacto</a>
+          <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20cotizar%20un%20plan%20de%20internet%20en%20Durango" target="_blank"
+             class="magnetic-btn bg-accent-500 hover:bg-accent-600 text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition-all duration-200 hover:scale-105 active:scale-95 shadow-lg">
+            Cotizar Ahora
+          </a>
+        </nav>
+
+        <!-- Mobile menu button -->
+        <button id="mobile-menu-btn" class="md:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-primary-800/95 backdrop-blur-md border-t border-white/10">
+      <div class="px-4 py-4 space-y-2">
+        <a href="#planes" class="block text-white/90 hover:text-white font-medium py-2 px-3 rounded-lg hover:bg-white/10 transition-colors mobile-nav-link">Planes</a>
+        <a href="#beneficios" class="block text-white/90 hover:text-white font-medium py-2 px-3 rounded-lg hover:bg-white/10 transition-colors mobile-nav-link">Beneficios</a>
+        <a href="#empresas" class="block text-white/90 hover:text-white font-medium py-2 px-3 rounded-lg hover:bg-white/10 transition-colors mobile-nav-link">Empresas</a>
+        <a href="#contacto" class="block text-white/90 hover:text-white font-medium py-2 px-3 rounded-lg hover:bg-white/10 transition-colors mobile-nav-link">Contacto</a>
+        <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20cotizar%20un%20plan%20de%20internet%20en%20Durango" target="_blank"
+           class="block bg-accent-500 text-white font-semibold py-3 px-3 rounded-xl text-center mt-2">
+          Cotizar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="hero-gradient min-h-screen flex items-center relative overflow-hidden pt-20">
+      <!-- Background decorative elements -->
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+      <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+          <!-- Left: Copy -->
+          <div class="text-center lg:text-left">
+            <div id="hero-badge" class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/20 text-white text-sm font-medium px-4 py-2 rounded-full mb-6">
+              <span class="w-2 h-2 bg-accent-400 rounded-full animate-pulse"></span>
+              Contratista Autorizado MEGA · Exclusivo en Durango
+            </div>
+
+            <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-black text-white leading-tight mb-6">
+              Fibra óptica
+              <span class="text-gradient-shimmer block">a máxima velocidad.</span>
+              Solo en Durango.
+            </h1>
+
+            <!-- Mobile-only hero visual placed beneath the title -->
+            <div class="lg:hidden">
+              <div class="hero-image-wrapper">
+                <img
+                  src="image-section-tv-desktop.webp"
+                  alt="Internet de fibra óptica con TV Xview+ y entretenimiento en Durango"
+                  class="hero-product-img"
+                  loading="eager"
+                />
+                <div class="hero-img-badge hero-img-badge--top">
+                  <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse inline-block"></span>
+                  Velocidad Simétrica Real
+                </div>
+                <div class="hero-img-badge hero-img-badge--bottom">
+                  <span>📺</span> Xview+ · <span>📞</span> Telefonía · <span>🎬</span> Amazon Prime
+                </div>
+              </div>
+            </div>
+
+            <p id="hero-subtitle" class="text-lg sm:text-xl text-blue-100 font-medium mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+              Internet simétrico por fibra óptica hasta <strong class="text-white">1000 Megas</strong>, con TV Xview+, streaming y telefonía incluida. Cobertura y asesoría 100% dedicadas a Durango.
+            </p>
+
+            <div id="hero-ctas" class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <a href="#planes"
+                 class="magnetic-btn bg-accent-500 hover:bg-accent-600 text-white font-bold text-lg px-8 py-4 rounded-2xl transition-all duration-200 hover:scale-105 active:scale-95 shadow-xl shadow-accent-500/30 text-center">
+                Ver Planes y Precios
+              </a>
+              <a href="https://wa.me/526181525434?text=Hola,%20vi%20su%20pagina%20web%20y%20me%20interesa%20contratar%20internet%20en%20Durango" target="_blank"
+                 class="magnetic-btn bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/30 text-white font-bold text-lg px-8 py-4 rounded-2xl transition-all duration-200 hover:scale-105 active:scale-95 text-center flex items-center justify-center gap-3">
+                <svg class="w-6 h-6 text-green-400" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                Cotizar por WhatsApp
+              </a>
+            </div>
+
+            <!-- Stats row -->
+            <div id="hero-stats" class="flex flex-wrap gap-8 justify-center lg:justify-start mt-12 pt-12 border-t border-white/20">
+              <div class="text-center lg:text-left">
+                <div class="text-3xl font-black text-white" data-counter="1000">0</div>
+                <div class="text-sm text-blue-200 font-medium">Megas de velocidad máxima</div>
+              </div>
+              <div class="text-center lg:text-left">
+                <div class="text-3xl font-black text-white" data-counter="130" data-counter-suffix="+">0</div>
+                <div class="text-sm text-blue-200 font-medium">Canales con Xview+</div>
+              </div>
+              <div class="text-center lg:text-left">
+                <div class="text-3xl font-black text-white" data-counter="24" data-counter-suffix="/7">0</div>
+                <div class="text-sm text-blue-200 font-medium">Soporte por WhatsApp</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Visual -->
+          <div id="hero-visual" class="hidden lg:flex items-center justify-center">
+            <div class="hero-image-wrapper">
+              <img
+                src="image-section-tv-desktop.webp"
+                alt="Internet de fibra óptica con TV Xview+ y entretenimiento en Durango"
+                class="hero-product-img"
+                loading="eager"
+              />
+              <!-- Floating badges over the image -->
+              <div class="hero-img-badge hero-img-badge--top">
+                <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse inline-block"></span>
+                Velocidad Simétrica Real
+              </div>
+              <div class="hero-img-badge hero-img-badge--bottom">
+                <span>📺</span> Xview+ · <span>📞</span> Telefonía · <span>🎬</span> Amazon Prime
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-20 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-white/60">
+        <span class="text-xs font-medium tracking-widest uppercase">Ver planes</span>
+        <div class="scroll-indicator-arrow"></div>
+      </div>
+
+      <!-- Section divider (animated waves) -->
+      <div class="section-divider">
+        <div class="wave-track">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,64 C240,120 480,0 720,32 C960,64 1200,120 1440,64 L1440,120 L0,120 Z" fill="#f9fafb"></path>
+          </svg>
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,64 C240,120 480,0 720,32 C960,64 1200,120 1440,64 L1440,120 L0,120 Z" fill="#f9fafb"></path>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLANES SECTION ============ -->
+    <section id="planes" class="py-20 lg:py-28 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <div class="text-center mb-16 section-header">
+          <span class="inline-block text-primary-600 font-semibold text-sm tracking-widest uppercase mb-3">Planes Disponibles</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+            Elige el plan perfecto<br class="hidden sm:block" />
+            <span class="text-primary-600">para tu hogar o negocio</span>
+          </h2>
+          <p class="text-gray-500 text-lg max-w-xl mx-auto">Fibra óptica simétrica con instalación coordinada por tu contratista local en Durango.</p>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8 plans-grid">
+
+          <!-- Plan 1: Internet 200 -->
+          <article class="plan-card bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-12 h-12 bg-blue-50 rounded-2xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-primary-600 uppercase tracking-wider">Plan Internet</div>
+                <div class="font-bold text-gray-900 text-lg">Esencial 200</div>
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <div class="flex items-end gap-1 mb-1">
+                <span class="text-5xl font-black text-gray-900">$350</span>
+                <span class="text-gray-500 font-medium mb-2">/mes*</span>
+              </div>
+              <p class="text-sm text-gray-500">Internet simétrico + telefonía fija</p>
+            </div>
+
+            <div class="bg-primary-600 text-white text-center font-black text-4xl py-4 rounded-2xl mb-6">
+              200 MB
+            </div>
+
+            <ul class="space-y-3 mb-8 flex-1">
+              <li class="flex items-center gap-3 text-gray-700">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Internet simétrico 200 Megas</span>
+              </li>
+              <li class="flex items-center gap-3 text-gray-700">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Fibra óptica real</span>
+              </li>
+              <li class="flex items-center gap-3 text-gray-700">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Telefonía fija incluida</span>
+              </li>
+              <li class="flex items-center gap-3 text-gray-700">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Soporte técnico personalizado</span>
+              </li>
+            </ul>
+
+            <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20el%20Plan%20Internet%20200%20Megas%20por%20%24350%20al%20mes" target="_blank"
+               class="block bg-primary-600 hover:bg-primary-700 text-white font-bold py-4 px-6 rounded-2xl text-center transition-all duration-200 hover:scale-105 active:scale-95">
+              Contratar Internet 200
+            </a>
+          </article>
+
+          <!-- Plan 2: Internet + TV — DESTACADO -->
+          <article class="plan-card plan-card--featured bg-primary-700 rounded-3xl p-8 shadow-2xl flex flex-col relative overflow-hidden scale-105 z-10">
+            <!-- Badge popular -->
+            <div class="absolute top-0 right-0 bg-accent-500 text-white text-xs font-bold px-4 py-2 rounded-bl-2xl rounded-tr-3xl uppercase tracking-wider">
+              ⭐ Más Popular
+            </div>
+
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-12 h-12 bg-white/15 rounded-2xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2h-2" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-blue-200 uppercase tracking-wider">Plan Hogar</div>
+                <div class="font-bold text-white text-lg">Internet + TV</div>
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <div class="flex items-end gap-1 mb-1">
+                <span class="text-5xl font-black text-white">$500</span>
+                <span class="text-blue-200 font-medium mb-2">/mes*</span>
+              </div>
+              <p class="text-sm text-blue-300">Internet + Xview+ + Amazon Prime</p>
+            </div>
+
+            <div class="bg-accent-500 text-white text-center font-black text-4xl py-4 rounded-2xl mb-6">
+              200 MB
+            </div>
+
+            <ul class="space-y-3 mb-8 flex-1">
+              <li class="flex items-center gap-3 text-blue-100">
+                <svg class="w-5 h-5 text-accent-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Internet simétrico 200 Megas</span>
+              </li>
+              <li class="flex items-center gap-3 text-blue-100">
+                <svg class="w-5 h-5 text-accent-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Xview+ TV Interactiva (130+ canales)</span>
+              </li>
+              <li class="flex items-center gap-3 text-blue-100">
+                <svg class="w-5 h-5 text-accent-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Amazon Prime incluido, sin costo extra</span>
+              </li>
+              <li class="flex items-center gap-3 text-blue-100">
+                <svg class="w-5 h-5 text-accent-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Telefonía fija incluida</span>
+              </li>
+              <li class="flex items-center gap-3 text-blue-100">
+                <svg class="w-5 h-5 text-accent-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Streaming+ disponible desde $299/mes</span>
+              </li>
+            </ul>
+
+            <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20el%20Plan%20Internet%20%2B%20TV%20200%20Megas%20por%20%24500%20al%20mes" target="_blank"
+               class="block bg-accent-500 hover:bg-accent-600 text-white font-bold py-4 px-6 rounded-2xl text-center transition-all duration-200 hover:scale-105 active:scale-95 shadow-lg shadow-accent-500/30">
+              Contratar Internet + TV
+            </a>
+          </article>
+
+          <!-- Plan 3: Promo 1000 Megas -->
+          <article class="plan-card bg-gray-900 rounded-3xl p-8 shadow-sm flex flex-col relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-primary-500 text-white text-xs font-bold px-4 py-2 rounded-bl-2xl rounded-tr-3xl uppercase tracking-wider">
+              🔥 Promo 6 Meses
+            </div>
+
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Promoción Especial</div>
+                <div class="font-bold text-white text-lg">1000 Megas</div>
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <div class="flex items-end gap-1 mb-1">
+                <span class="text-5xl font-black text-white">$500</span>
+                <span class="text-gray-400 font-medium mb-2">/mes*</span>
+              </div>
+              <p class="text-sm text-gray-400">Precio promocional por 6 meses</p>
+            </div>
+
+            <div class="bg-white text-gray-900 text-center font-black text-4xl py-4 rounded-2xl mb-6">
+              1000 MB
+            </div>
+
+            <ul class="space-y-3 mb-8 flex-1">
+              <li class="flex items-center gap-3 text-gray-300">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Internet simétrico 1000 Megas</span>
+              </li>
+              <li class="flex items-center gap-3 text-gray-300">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Xview+ TV Interactiva incluida</span>
+              </li>
+              <li class="flex items-center gap-3 text-gray-300">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Ideal para streaming 4K, gaming y home office</span>
+              </li>
+              <li class="flex items-center gap-3 text-gray-300">
+                <svg class="w-5 h-5 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+                <span class="font-medium">Promoción por tiempo limitado</span>
+              </li>
+            </ul>
+
+            <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20la%20promocion%20de%201000%20Megas%20por%20%24500%20al%20mes%20x%206%20meses" target="_blank"
+               class="block bg-white hover:bg-gray-100 text-gray-900 font-bold py-4 px-6 rounded-2xl text-center transition-all duration-200 hover:scale-105 active:scale-95">
+              Aprovechar Promo 1000 Megas
+            </a>
+          </article>
+
+        </div>
+
+        <!-- Legal disclaimer -->
+        <div class="mt-10 text-center">
+          <p class="text-gray-400 text-sm max-w-2xl mx-auto">*Precios, velocidades y promociones sujetos a cambios, restricciones, disponibilidad y vigencia. Cobertura sujeta a validación en tu domicilio dentro de Durango, Dgo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPLEMENTOS SECTION ============ -->
+    <section class="py-16 lg:py-20 bg-white overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14 section-header">
+          <span class="inline-block text-primary-600 font-semibold text-sm tracking-widest uppercase mb-3">Complementa tu Plan</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-4">
+            Lleva tu experiencia
+            <span class="text-primary-600">más lejos</span>
+          </h2>
+          <p class="text-gray-500 text-lg max-w-xl mx-auto">Agrega entretenimiento premium y líneas móviles a tu plan de internet.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8 addons-grid">
+
+          <!-- Streaming+ -->
+          <article class="addon-card bg-gray-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-12 h-12 bg-purple-100 rounded-2xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-purple-600 uppercase tracking-wider">Entretenimiento</div>
+                <div class="font-bold text-gray-900 text-xl">Streaming+</div>
+              </div>
+            </div>
+            <p class="text-gray-500 leading-relaxed mb-5">¿Por qué elegir una sola? Mejor todas juntas en un solo pago, adicional a tu mensualidad de Internet + TV.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="bg-white border border-gray-200 text-gray-700 text-xs font-semibold px-3 py-1.5 rounded-full">Netflix</span>
+              <span class="bg-white border border-gray-200 text-gray-700 text-xs font-semibold px-3 py-1.5 rounded-full">HBO Max</span>
+              <span class="bg-white border border-gray-200 text-gray-700 text-xs font-semibold px-3 py-1.5 rounded-full">Disney+</span>
+              <span class="bg-white border border-gray-200 text-gray-700 text-xs font-semibold px-3 py-1.5 rounded-full">Amazon Prime</span>
+            </div>
+            <div class="flex items-end gap-1 mb-6">
+              <span class="text-3xl font-black text-gray-900">$299</span>
+              <span class="text-gray-500 font-medium mb-1">/mes adicional</span>
+            </div>
+            <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20agregar%20Streaming%2B%20por%20%24299%20al%20mes" target="_blank"
+               class="mt-auto block bg-purple-600 hover:bg-purple-700 text-white font-bold py-3.5 px-6 rounded-2xl text-center transition-all duration-200 hover:scale-105 active:scale-95">
+              Agregar Streaming+
+            </a>
+          </article>
+
+          <!-- Mega Móvil -->
+          <article class="addon-card bg-gray-50 rounded-3xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-12 h-12 bg-orange-100 rounded-2xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v10a2 2 0 002 2h5m0-14h7a2 2 0 012 2v10a2 2 0 01-2 2h-7m0-14v14" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-orange-600 uppercase tracking-wider">Líneas Móviles</div>
+                <div class="font-bold text-gray-900 text-xl">Mega Móvil</div>
+              </div>
+            </div>
+            <p class="text-gray-500 leading-relaxed mb-5">Agrega líneas celulares a tu plan y conserva tu número actual.</p>
+
+            <div class="space-y-3 mb-6">
+              <div class="flex items-center justify-between bg-white rounded-2xl border border-gray-200 px-4 py-3">
+                <div>
+                  <div class="font-bold text-gray-900">1 línea · 6GB</div>
+                  <div class="text-xs text-orange-600 font-semibold">Desde $100/mes en promo con 1000 Megas*</div>
+                </div>
+                <div class="text-lg font-black text-gray-900">$180<span class="text-xs text-gray-400 font-medium">/mes</span></div>
+              </div>
+              <div class="flex items-center justify-between bg-white rounded-2xl border border-gray-200 px-4 py-3">
+                <div class="font-bold text-gray-900">2 líneas · 30GB + 6GB</div>
+                <div class="text-lg font-black text-gray-900">$270<span class="text-xs text-gray-400 font-medium">/mes</span></div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/526181525434?text=Hola,%20me%20interesa%20agregar%20una%20linea%20Mega%20Movil%20a%20mi%20plan" target="_blank"
+               class="mt-auto block bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 px-6 rounded-2xl text-center transition-all duration-200 hover:scale-105 active:scale-95">
+              Agregar Mega Móvil
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFICIOS SECTION ============ -->
+    <section id="beneficios" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-16 section-header">
+          <span class="inline-block text-primary-600 font-semibold text-sm tracking-widest uppercase mb-3">¿Por qué elegirnos?</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 mb-4">
+            La diferencia está en ser
+            <span class="text-primary-600">especialistas de Durango</span>
+          </h2>
+          <p class="text-gray-500 text-lg max-w-xl mx-auto">No solo contratas internet. Tienes un contratista local de confianza que te acompaña antes, durante y después.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 benefits-grid">
+
+          <div class="benefit-card p-8 rounded-3xl bg-gray-50 hover:bg-primary-50 transition-colors duration-300 group">
+            <div class="w-14 h-14 bg-primary-100 group-hover:bg-primary-200 rounded-2xl flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-xl mb-2">Velocidad Simétrica Real</h3>
+            <p class="text-gray-500 leading-relaxed">Hasta 1000 Megas de fibra óptica simétrica. Streaming, videollamadas y descargas sin interrupciones.</p>
+          </div>
+
+          <div class="benefit-card p-8 rounded-3xl bg-gray-50 hover:bg-primary-50 transition-colors duration-300 group">
+            <div class="w-14 h-14 bg-purple-100 group-hover:bg-purple-200 rounded-2xl flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-7 h-7 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-xl mb-2">Entretenimiento Total</h3>
+            <p class="text-gray-500 leading-relaxed">Xview+ con 130+ canales, Amazon Prime incluido y Streaming+ opcional con Netflix, HBO Max y Disney+.</p>
+          </div>
+
+          <div class="benefit-card p-8 rounded-3xl bg-gray-50 hover:bg-primary-50 transition-colors duration-300 group">
+            <div class="w-14 h-14 bg-green-100 group-hover:bg-green-200 rounded-2xl flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-7 h-7 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-xl mb-2">Asesoría 100% Personalizada</h3>
+            <p class="text-gray-500 leading-relaxed">Te orientamos para elegir el plan ideal para ti o tu negocio. Atención directa y sin llamadas a call center.</p>
+          </div>
+
+          <div class="benefit-card p-8 rounded-3xl bg-gray-50 hover:bg-primary-50 transition-colors duration-300 group">
+            <div class="w-14 h-14 bg-amber-100 group-hover:bg-amber-200 rounded-2xl flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-7 h-7 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-xl mb-2">Especialistas Exclusivos de Durango</h3>
+            <p class="text-gray-500 leading-relaxed">Nos dedicamos 100% a Durango. Conocemos la zona y confirmamos tu cobertura real antes de instalar.</p>
+          </div>
+
+          <div class="benefit-card p-8 rounded-3xl bg-gray-50 hover:bg-primary-50 transition-colors duration-300 group">
+            <div class="w-14 h-14 bg-orange-100 group-hover:bg-orange-200 rounded-2xl flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-7 h-7 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v10a2 2 0 002 2h5m0-14h7a2 2 0 012 2v10a2 2 0 01-2 2h-7m0-14v14" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-xl mb-2">Mega Móvil Incluido</h3>
+            <p class="text-gray-500 leading-relaxed">Agrega líneas celulares con datos a tu plan y conserva tu número actual.</p>
+          </div>
+
+          <div class="benefit-card p-8 rounded-3xl bg-gray-50 hover:bg-primary-50 transition-colors duration-300 group">
+            <div class="w-14 h-14 bg-teal-100 group-hover:bg-teal-200 rounded-2xl flex items-center justify-center mb-5 transition-colors">
+              <svg class="w-7 h-7 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-xl mb-2">Soporte Postventa Directo</h3>
+            <p class="text-gray-500 leading-relaxed">Te ayudamos incluso después de la instalación. Cualquier problema, nos contactas directo por WhatsApp.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMPRESAS SECTION ============ -->
+    <section id="empresas" class="py-20 lg:py-28 bg-gray-900 relative overflow-hidden">
+      <div class="empresas-bg-pattern"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+          <!-- Left -->
+          <div class="empresas-content">
+            <span class="inline-block text-accent-400 font-semibold text-sm tracking-widest uppercase mb-3">Para Empresas</span>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-6 leading-tight">
+              Impulsa tu negocio con
+              <span class="text-accent-400">hasta 1000 Megas</span>
+            </h2>
+            <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+              El plan empresarial está diseñado para negocios en Durango que necesitan conectividad robusta, estable y escalable. Hoteles, restaurantes, oficinas, consultorios y comercios de toda la ciudad.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4 mb-8">
+              <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                <div class="text-3xl mb-2">⚡</div>
+                <div class="font-bold text-white mb-1">Hasta 1000 Megas</div>
+                <div class="text-gray-400 text-sm">Velocidad escalable según las necesidades de tu negocio.</div>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                <div class="text-3xl mb-2">🎬</div>
+                <div class="font-bold text-white mb-1">Entretenimiento Incluido</div>
+                <div class="text-gray-400 text-sm">Xview+ y Amazon Prime para salas de espera y recepción.</div>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                <div class="text-3xl mb-2">📱</div>
+                <div class="font-bold text-white mb-1">Mega Móvil para tu Equipo</div>
+                <div class="text-gray-400 text-sm">Líneas celulares adicionales disponibles para tu personal.</div>
+              </div>
+              <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                <div class="text-3xl mb-2">🏢</div>
+                <div class="font-bold text-white mb-1">Soporte Dedicado</div>
+                <div class="text-gray-400 text-sm">Atención prioritaria y directa con tu contratista en Durango.</div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/526181525434?text=Hola,%20tengo%20un%20negocio%20en%20Durango%20y%20me%20interesa%20el%20plan%20empresarial" target="_blank"
+               class="magnetic-btn inline-flex items-center gap-3 bg-accent-500 hover:bg-accent-600 text-white font-bold text-lg px-8 py-4 rounded-2xl transition-all duration-200 hover:scale-105 active:scale-95 shadow-xl shadow-accent-500/20">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Solicitar Cotización Empresarial
+            </a>
+          </div>
+
+          <!-- Right: Visual stats -->
+          <div class="empresas-visual hidden lg:block">
+            <div class="relative">
+              <div class="bg-white/5 border border-white/10 rounded-3xl p-8">
+                <div class="text-center mb-8">
+                  <div class="text-7xl font-black text-white mb-2"><span data-counter="1000" data-counter-suffix="+">0</span></div>
+                  <div class="text-gray-400 font-medium">Megas de velocidad empresarial</div>
+                </div>
+                <div class="space-y-4">
+                  <div class="flex items-center justify-between py-3 border-b border-white/10">
+                    <span class="text-gray-400">Velocidad máxima</span>
+                    <span class="text-white font-bold">1000 Megas</span>
+                  </div>
+                  <div class="flex items-center justify-between py-3 border-b border-white/10">
+                    <span class="text-gray-400">Cobertura</span>
+                    <span class="text-accent-400 font-bold">100% Durango</span>
+                  </div>
+                  <div class="flex items-center justify-between py-3 border-b border-white/10">
+                    <span class="text-gray-400">Soporte</span>
+                    <span class="text-white font-bold">Directo por WhatsApp</span>
+                  </div>
+                  <div class="flex items-center justify-between py-3">
+                    <span class="text-gray-400">Contratación</span>
+                    <span class="text-green-400 font-bold">Asesoría personalizada</span>
+                  </div>
+                </div>
+                <div class="mt-8 p-4 bg-accent-500/10 border border-accent-500/20 rounded-2xl text-center">
+                  <p class="text-accent-400 font-semibold text-sm">🔒 Contratista autorizado de servicios <strong class="text-white">MEGA</strong></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COBERTURA / LOGÍSTICA SECTION ============ -->
+    <section class="py-20 lg:py-24 bg-white relative">
+      <div class="section-divider section-divider--top">
+        <div class="wave-track wave-track--reverse">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,56 C240,0 480,120 720,88 C960,56 1200,0 1440,56 L1440,0 L0,0 Z" fill="#111827"></path>
+          </svg>
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,56 C240,0 480,120 720,88 C960,56 1200,0 1440,56 L1440,0 L0,0 Z" fill="#111827"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14 section-header">
+          <span class="inline-block text-primary-600 font-semibold text-sm tracking-widest uppercase mb-3">Cobertura y Atención</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-4">
+            Especialistas exclusivos de Durango
+          </h2>
+          <p class="text-gray-500 text-lg max-w-xl mx-auto">Nos dedicamos 100% a Durango — por eso conocemos la zona y confirmamos tu cobertura antes de instalar.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="text-center p-8 bg-gray-50 rounded-3xl">
+            <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Zona de Servicio</h3>
+            <p class="text-gray-500">Ciudad de Durango y su área metropolitana, Dgo. No prestamos servicio fuera de esta zona.</p>
+          </div>
+
+          <div class="text-center p-8 bg-gray-50 rounded-3xl">
+            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Horario de Atención</h3>
+            <p class="text-gray-500">Lunes a Sábado en horario comercial. Respuesta por WhatsApp todos los días.</p>
+          </div>
+
+          <div class="text-center p-8 bg-gray-50 rounded-3xl">
+            <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+            </div>
+            <h3 class="font-bold text-gray-900 text-lg mb-2">Atención Directa</h3>
+            <p class="text-gray-500">Sin call centers. Tu contratista local te atiende por WhatsApp, teléfono o en sitio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO SECTION ============ -->
+    <section id="contacto" class="py-20 lg:py-28 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+
+          <!-- Left: Info -->
+          <div class="contact-info">
+            <span class="inline-block text-primary-600 font-semibold text-sm tracking-widest uppercase mb-3">Contáctanos</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mb-6">
+              Hablemos sobre<br/>
+              <span class="text-primary-600">tu plan ideal</span>
+            </h2>
+            <p class="text-gray-500 text-lg mb-8 leading-relaxed">
+              Cuéntanos qué necesitas y te ayudamos a elegir el plan perfecto para tu hogar o negocio en Durango. La asesoría es completamente gratuita.
+            </p>
+
+            <!-- Contact Details -->
+            <div class="space-y-5 mb-8">
+              <a href="https://wa.me/526181525434" target="_blank"
+                 class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-green-200 transition-all duration-200 group">
+                <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-green-200 transition-colors">
+                  <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400 font-medium uppercase tracking-wider mb-0.5">WhatsApp</div>
+                  <div class="font-bold text-gray-900 text-lg">618 152 5434</div>
+                </div>
+              </a>
+
+              <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-gray-100 shadow-sm">
+                <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400 font-medium uppercase tracking-wider mb-0.5">Ubicación</div>
+                  <div class="font-bold text-gray-900 text-lg">Durango, Dgo., México</div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-gray-100 shadow-sm">
+                <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-400 font-medium uppercase tracking-wider mb-0.5">Tiempo de Respuesta</div>
+                  <div class="font-bold text-gray-900 text-lg">Normalmente en minutos</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mapa -->
+            <div class="rounded-3xl overflow-hidden shadow-lg border border-gray-100 h-48">
+              <iframe
+                src="https://www.google.com/maps?q=Durango,+Durango,+M%C3%A9xico&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Durango, Dgo., México">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="contact-form-wrapper">
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
+              <h3 class="font-bold text-gray-900 text-2xl mb-2">Envíanos un mensaje</h3>
+              <p class="text-gray-500 mb-6">Te respondemos a la brevedad por WhatsApp.</p>
+
+              <form id="contact-form" class="space-y-5" onsubmit="handleFormSubmit(event)">
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Nombre completo *</label>
+                    <input type="text" name="nombre" required placeholder="Tu nombre"
+                           class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all text-gray-900 placeholder-gray-400" />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Teléfono *</label>
+                    <input type="tel" name="telefono" required placeholder="618 000 0000"
+                           class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all text-gray-900 placeholder-gray-400" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-sm font-semibold text-gray-700 mb-2">Tipo de servicio que te interesa</label>
+                  <select name="plan"
+                          class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all text-gray-700 bg-white">
+                    <option value="">Selecciona un plan...</option>
+                    <option value="internet-200">Internet 200 Megas — $350/mes</option>
+                    <option value="internet-tv-200">Internet + TV 200 Megas — $500/mes</option>
+                    <option value="promo-1000">Promoción 1000 Megas — $500/mes x 6 meses</option>
+                    <option value="empresarial">Plan Empresarial</option>
+                    <option value="otro">No lo sé aún, necesito asesoría</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-sm font-semibold text-gray-700 mb-2">Mensaje</label>
+                  <textarea name="mensaje" rows="4" placeholder="Cuéntanos más sobre lo que necesitas..."
+                            class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all text-gray-900 placeholder-gray-400 resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                        class="w-full bg-primary-600 hover:bg-primary-700 text-white font-bold py-4 px-6 rounded-2xl transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-primary-500/25 flex items-center justify-center gap-3">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                  </svg>
+                  Enviar por WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-primary-600 flex items-center justify-center">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-bold text-white">Conecta Durango</div>
+              <div class="text-xs text-gray-400">Contratista Autorizado MEGA</div>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">Internet de fibra óptica, TV y telefonía para hogar y negocio. Contratista autorizado con cobertura exclusiva en Durango, Dgo.</p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-4">Planes</h4>
+          <ul class="space-y-2 text-gray-400 text-sm">
+            <li><a href="#planes" class="hover:text-white transition-colors">Internet 200 Megas — $350/mes</a></li>
+            <li><a href="#planes" class="hover:text-white transition-colors">Internet + TV 200 Megas — $500/mes</a></li>
+            <li><a href="#planes" class="hover:text-white transition-colors">Promoción 1000 Megas — $500/mes x 6m</a></li>
+            <li><a href="#empresas" class="hover:text-white transition-colors">Plan Empresarial</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-4">Contacto</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              <span>618 152 5434</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              </svg>
+              <span>Durango, Dgo., México</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138z" />
+              </svg>
+              <span>Contratista autorizado MEGA</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+        <p>© 2026 Conecta Durango — Contratista Autorizado de Servicios de Telecomunicaciones. Servicio exclusivo en Durango, Dgo., México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOATING BUTTON ============ -->
+  <a href="https://wa.me/526181525434?text=Hola,%20vi%20su%20pagina%20web%20y%20me%20interesa%20contratar%20internet%20en%20Durango" target="_blank"
+     id="whatsapp-float"
+     class="fixed bottom-6 left-6 z-50 w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40 transition-all duration-200 hover:scale-110 active:scale-95"
+     aria-label="Contactar por WhatsApp">
+    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <!-- Tooltip -->
+    <span class="whatsapp-tooltip">¡Escríbenos!</span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
